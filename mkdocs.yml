@@ -1,10 +1,12 @@
-site_name: Program Template
-site_url: https://example.com
+site_name: Networking
+site_url: https://jor-donegal.github.io/Networking26/
 theme:
+  logo: images/Network.jpg
   name: readthedocs
-  logo: images/DeathStar.jpg
-
-copyright: Copyright © 2026, John O'Raw
+  palette:
+    scheme: default
+    primary: yellow
+    accent: deep purple
 
 markdown_extensions:
   - pymdownx.highlight:
@@ -16,3 +18,5 @@ markdown_extensions:
   - pymdownx.superfences
   - admonition
   - pymdownx.details
+
+copyright: Copyright © 2026, John O'Raw
