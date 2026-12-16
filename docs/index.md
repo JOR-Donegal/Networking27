@@ -2,7 +2,7 @@
 
 !!! abstract "Networking L9"
 
-Welcome to this module, Networking at post-graduate level. I plan and orchestrate my modules with 10 weeks of content, weeks 2-11. This iteration of the module was arranged for local delivery AND e-delivery for remote students.
+Welcome to this module, Networking at post-graduate level, 10 credit equivalent. I plan and orchestrate my modules with 10 weeks of content, weeks 2-11. This iteration of the module was arranged for local delivery AND e-delivery for remote students.
 
 I reserve week 1 for introductions and getting started.
 
