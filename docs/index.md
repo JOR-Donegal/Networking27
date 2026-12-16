@@ -1,27 +1,33 @@
 # Introduction
 
-!!! abstract "This site contains basic notes in PROGRAMME."
+!!! abstract "Networking L9"
 
-
-Welcome to this module, PROGRAMME. I plan and orchestrate my modules with 10 weeks of content, weeks 2-11. This iteration of the module was arranged for e-delivery for remote students.
+Welcome to this module, Networking at post-graduate level. I plan and orchestrate my modules with 10 weeks of content, weeks 2-11. This iteration of the module was arranged for local delivery AND e-delivery for remote students.
 
 I reserve week 1 for introductions and getting started.
 
 The major areas covered in weeks 2-11 are
 
-- Topic 1
-- Topic 2
-- Topic 3
-- Topic 4  
+- Physical Network design
+- LAN Network design
+- WAN Network design
+- Zones and perimeters
 
 I reserve week 12/13 for clean up at the end...or run over time if we need it.
 
-This module is intended for students who already have some background in scripting and automation, networking and operating systems. It is assumed you already have an undergraduate degree in computing or a similar discipline. The material is thus pitched at people who can self-learn. The content and structure of this module was created c. 2015 and last revised in 2022. It is updated annually. 
+The assessment material is based around doing all this work as a case study.
 
-If you are doing this module remotely, you need a good modern computer, review my [Getting Started](https://jor-donegal.github.io/GettingStarted26/i/) notes 1 to understand what you need.
+This is intended as a foundation module and has minimal prerequisites. It is assumed you already have an undergraduate degree in computing or a similar discipline. The material is thus pitched at people who can self-learn. I intend to provide the student with a solid grounding in network infrastructure requirements and practices both from a theoretical perspective and as an applied discipline. I began working with TCP/IP and Ethernet in the 1980s (!) and have been writing course and training material since the late 1990s. This module was written in 2015 and is updated annually, the most recent syllabus update was in 2022 and content was updated in 2026.
+
+If you are doing this module remotely, you need a good modern computer, review my "Getting Started notes now to understand what you need.
+
+In these documents, there are key terms. These will be _italicized_. You may need to look up these terms to get a full understanding of them.
+
+Commands are generally shown in __bold__.
 
 ## Copyright
-The content of these notes are (c) John ORaw 2026.
+
+The content of these notes are (c) John ORaw 2027.
 
 I have tried to acknowledge and cite sources, if you think I have missed crediting someone else's work, please contact me by university e-mail and I will remedy.
 
